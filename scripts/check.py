@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-# CI Rescue rehearsal sample: deliberate off-by-one defect.
+# CI Rescue rehearsal sample: fixed off-by-one defect.
 def expected_value():
     return 42
 
 def actual_value():
-    return 41
+    return 42
 
 if __name__ == '__main__':
     got = actual_value()
